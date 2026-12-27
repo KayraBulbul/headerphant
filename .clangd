@@ -1,0 +1,10 @@
+# Language standards for clangd, matching the Makefile.
+If:
+  PathMatch: .*\.[ch]
+CompileFlags:
+  Add: [-std=gnu11]
+---
+If:
+  PathMatch: .*/bench_stringz\.cpp
+CompileFlags:
+  Add: [-std=c++23]
